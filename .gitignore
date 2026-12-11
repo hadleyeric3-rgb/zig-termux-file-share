@@ -1,0 +1,11 @@
+.env
+.env.*
+.env*
+.envrc
+node_modules/
+.zig-cache/
+zig-cache/
+zig-out/
+*.log
+*.pem
+*.key
